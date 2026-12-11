@@ -29,5 +29,10 @@
     "localip",
     "locale",
     "break"
-  ]
+  ],
+  "logo": {
+    "type": "kitty-icat",
+    "source": "/home/michael/Pictures/Wallpapers/code_geass_cc_pizza_stacked.gif",
+    "width": 33
+  }
 }
